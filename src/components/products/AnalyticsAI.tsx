@@ -1,12 +1,12 @@
 import React from 'react';
 import { BarChart2, PieChart, LineChart, Brain, Database } from 'lucide-react';
 import PublicLayout from '../layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const AnalyticsAI: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Analytics AI – Data-Driven School Intelligence - Dumroo.ai</title>
         <meta name="description" content="Gain powerful data-driven insights with Analytics AI for schools visualize academic, behavioral, and institutional performance trends." />
         
@@ -23,7 +23,7 @@ const AnalyticsAI: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/products/analytics-ai" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

@@ -1,7 +1,7 @@
 import React from 'react';
 import { cn } from '../lib/utils';
 import PublicLayout from './layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const images = [
   {
@@ -69,7 +69,7 @@ const images = [
 const Gallery: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Dumroo.ai Gallery – Innovation in Education Captured</title>
         <meta name="description" content="Browse our gallery featuring real-life classrooms, events, and AI integration moments that redefine digital education." />
         
@@ -86,7 +86,7 @@ const Gallery: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/gallery" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

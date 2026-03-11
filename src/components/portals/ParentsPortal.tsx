@@ -9,7 +9,7 @@ import {
 import { cn } from '../../lib/utils';
 import Navigation from '../landing/Navigation';
 import Footer from '../landing/Footer';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const features = [
   {
@@ -99,7 +99,7 @@ const benefits = [
 const ParentsPortal: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col">
-      <Helmet>
+      <HelmetProvider>
         <title>Parent Portal – Stay Connected with Child's Progress - Dumroo.ai</title>
         <meta name="description" content="Stay updated on your child's education and performance through the Parent Portal transparent insights powered by AI." />
         
@@ -116,7 +116,7 @@ const ParentsPortal: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/portals/parent-portal" />
-      </Helmet>
+      </HelmetProvider>
       <Navigation />
       
       <main className="flex-1">

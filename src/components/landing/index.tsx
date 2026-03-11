@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 import Navigation from './Navigation';
 import Announcement from './Announcement';
 import Hero from './HeroSection';
@@ -31,7 +31,7 @@ const Landing: React.FC = () => {
 
   return (
     <div className="min-h-screen overflow-x-hidden font-sans">
-      <Helmet>
+      <HelmetProvider>
         <title>AI for Teachers with School Decision Intelligence - Dumroo AI</title>
         <meta name="description" content="Empowering schools and students with AI-driven tools that enhance learning, performance, and personalization across every level of education." />
         
@@ -48,7 +48,7 @@ const Landing: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/" />
-      </Helmet>
+      </HelmetProvider>
       <Navigation />
       <Announcement />
       <Hero />

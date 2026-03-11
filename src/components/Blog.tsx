@@ -2,7 +2,7 @@ import React from 'react';
 import { Calendar, ChevronRight, ExternalLink } from 'lucide-react';
 import { cn } from '../lib/utils';
 import PublicLayout from './layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const newsItems = [
   {
@@ -47,7 +47,7 @@ const newsItems = [
 const Blog: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>AI in Education Insights & Blogs - Dumroo.ai</title>
         <meta name="description" content="Insights on AI in education, smart teaching tools, and adaptive learning strategies for schools and educators worldwide." />
         
@@ -64,7 +64,7 @@ const Blog: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/blog" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

@@ -1,12 +1,12 @@
 import React from 'react';
 import { BarChart2, Star, Target, Award, TrendingUp } from 'lucide-react';
 import PublicLayout from '../layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const PerformanceAI: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Performance AI – Analyze Learning Outcomes - Dumroo.ai</title>
         <meta name="description" content="Boost school outcomes with Performance AI analyzing key learning metrics to identify strengths, gaps, and actionable improvements." />
         
@@ -23,7 +23,7 @@ const PerformanceAI: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/products/performance-ai" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

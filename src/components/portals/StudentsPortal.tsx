@@ -8,7 +8,7 @@ import {
 import { cn } from '../../lib/utils';
 import Navigation from '../landing/Navigation';
 import Footer from '../landing/Footer';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const features = [
   {
@@ -98,7 +98,7 @@ const benefits = [
 const StudentsPortal: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col">
-      <Helmet>
+      <HelmetProvider>
         <title>Student Portal – Interactive Learning Dashboard - Dumroo.ai</title>
         <meta name="description" content="Engage students with an interactive dashboard track progress, assignments, and AI-powered feedback in the Student Portal." />
         
@@ -115,7 +115,7 @@ const StudentsPortal: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/portals/student-portal" />
-      </Helmet>
+      </HelmetProvider>
       <Navigation />
       
       <main className="flex-1">

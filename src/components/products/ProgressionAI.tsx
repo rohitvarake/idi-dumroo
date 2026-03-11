@@ -1,12 +1,12 @@
 import React from 'react';
 import { BarChart2, Clock, CheckCircle, TrendingUp, Users } from 'lucide-react';
 import PublicLayout from '../layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const ProgressionAI: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Progress AI – Track Student Growth with Insights - Dumroo.ai</title>
         <meta name="description" content="Measure academic progress in real time with Progress AI data insights that help educators track growth and improve learning performance." />
         
@@ -23,7 +23,7 @@ const ProgressionAI: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/products/progress-ai" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

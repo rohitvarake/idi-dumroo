@@ -4,7 +4,7 @@ import { submitContactForm } from '../services/contact';
 import useToastStore from '../stores/toast';
 import PublicLayout from './layout/PublicLayout';
 import { cn } from '../lib/utils';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -48,7 +48,7 @@ const Contact: React.FC = () => {
 
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Contact Dumroo.ai - Get in Touch with Our Team</title>
         <meta name="description" content="Get in touch with Dumroo.ai for product support, partnership inquiries, or demo requests. We’re here to help your institution grow." />
         
@@ -65,7 +65,7 @@ const Contact: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/contact" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

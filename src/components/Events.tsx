@@ -3,7 +3,7 @@ import { Calendar, MapPin, ExternalLink, Users, QrCode, Building2, Video, UserCi
 import { cn } from '../lib/utils';
 import PublicLayout from './layout/PublicLayout';
 import eventCover from '../assets/eventcover.png';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 // Event data
 const events = [
@@ -394,7 +394,7 @@ const Events: React.FC = () => {
 
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Dumroo.ai Events – Workshops, Webinars & Launches</title>
         <meta name="description" content="Join Dumroo.ai events including webinars, workshops, and innovation showcases dedicated to the future of AI in education." />
         
@@ -411,7 +411,7 @@ const Events: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/events" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Announcements Marquee */}
         <MarqueeAnnouncements />

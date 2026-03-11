@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Check, X, ArrowRight, Building2, User, Users, Zap, Sparkles, BookOpen, Calendar, MessageSquare, Mic, Brain, Accessibility } from 'lucide-react';
 import { cn } from '../lib/utils';
 import PublicLayout from './layout/PublicLayout';
+import { HelmetProvider } from 'react-helmet-async';
 
 // Define pricing tiers
 const pricingTiers = [
@@ -66,8 +67,25 @@ const Pricing: React.FC = () => {
   const [showPromotion, setShowPromotion] = useState(true);
 
   return (
-    <PublicLayout
-    >
+    <PublicLayout>
+      <HelmetProvider>
+              <title>Dumroo.ai Pricing – Innovation in Education Captured</title>
+              <meta name="description" content="Find transparent Dumroo.ai pricing plans for schools, educators, and institutions designed to make AI in education affordable." />
+              
+              {/* Open Graph / Facebook */}
+              <meta property="og:title" content="Dumroo.ai Pricing – Innovation in Education Captured" />
+              <meta property="og:description" content="Find transparent Dumroo.ai pricing plans for schools, educators, and institutions designed to make AI in education affordable." />
+              <meta property="og:url" content="https://dumroo.ai/pricing" />
+              <meta property="og:type" content="website" />
+              
+              {/* Twitter */}
+              <meta name="twitter:card" content="summary_large_image" />
+              <meta name="twitter:title" content="Dumroo.ai Pricing – Innovation in Education Captured" />
+              <meta name="twitter:description" content="Find transparent Dumroo.ai pricing plans for schools, educators, and institutions designed to make AI in education affordable." />
+              
+              {/* Canonical URL */}
+              <link rel="canonical" href="https://dumroo.ai/pricing" />
+      </HelmetProvider>
     <div className="bg-linear-to-b from-gray-50 to-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         {/* Header */}

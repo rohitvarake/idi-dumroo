@@ -5,7 +5,7 @@ import {
   Database, Key, Clock, AlertTriangle, Bell, Mail, ExternalLink, Download
 } from 'lucide-react';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const Privacy: React.FC = () => {
   const [policyUrl, setPolicyUrl] = useState<string>('');
@@ -32,7 +32,7 @@ const Privacy: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
-      <Helmet>
+      <HelmetProvider>
         <title>Privacy Policy - Dumroo.ai</title>
         <meta name="description" content="Read Dumroo.ai's Privacy Policy outlining our data protection, compliance, and secure use of educational information." />
         
@@ -49,7 +49,7 @@ const Privacy: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/privacy" />
-      </Helmet>
+      </HelmetProvider>
       {/* Hero Section */}
       <div className="bg-linear-to-r from-brand-600 to-brand-700 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">

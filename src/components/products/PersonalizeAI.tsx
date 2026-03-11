@@ -1,12 +1,12 @@
 import React from 'react';
 import { Target, Brain, Route, Sparkles, Users } from 'lucide-react';
 import PublicLayout from '../layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const PersonalizeAI: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Personalize AI – Adaptive Learning for Every Student - Dumroo.ai</title>
         <meta name="description" content="Deliver tailored learning paths for each student using Personalize AI adaptive technology that adjusts to every learner's pace." />
         
@@ -23,7 +23,7 @@ const PersonalizeAI: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/products/personalize-ai" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         

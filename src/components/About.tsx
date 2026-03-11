@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Users, Award, Brain, Linkedin } from 'lucide-react';
 import { cn } from '../lib/utils';
 import PublicLayout from './layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import {HelmetProvider } from 'react-helmet-async';
 
 interface TeamMember {
   name: string;
@@ -94,7 +94,7 @@ const TeamCard: React.FC<{ member: TeamMember }> = ({ member }) => {
 const About: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>About Dumroo AI- Revolutionizing K-12 Education with AI</title>
         <meta name="description" content="Dumroo.ai is transforming K-12 education through intelligent AI platforms built to personalize, measure, and improve student outcomes." />
         
@@ -111,7 +111,7 @@ const About: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/about" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

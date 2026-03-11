@@ -1,12 +1,12 @@
 import React from 'react';
 import { Heart, Brain, MessageSquare, Star, Users } from 'lucide-react';
 import PublicLayout from '../layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const CompanionAI: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Rooboo AI – Intelligent Chatbot for Schools - Dumroo.ai</title>
         <meta name="description" content="Enhance classroom communication with Rooboo AI the intelligent chatbot for student queries, scheduling, and academic support." />
         
@@ -23,7 +23,7 @@ const CompanionAI: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/products/rooboo-ai" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

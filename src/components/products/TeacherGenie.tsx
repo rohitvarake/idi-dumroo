@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Helmet } from "react-helmet-async";
+import { HelmetProvider } from "react-helmet-async";
 import { useLocation } from "react-router-dom";
 import {
   Sparkles,
@@ -61,10 +61,10 @@ const TeacherGenie: React.FC = () => {
   return (
     <PublicLayout>
       <div className="min-h-screen bg-linear-to-b from-blue-50 via-white to-blue-50">
-        <Helmet>
+        <HelmetProvider>
           <title>Teacher Genie AI Lesson Plan Generator for Teachers</title>
           <meta name="description" content="Create lesson plans faster with an AI lesson plan generator for teachers. Generate worksheets, quizzes, and assessments with standards alignment." />
-        </Helmet>
+        </HelmetProvider>
         {/* TOP STRIP / BREADCRUMB */}
         <div className="border-b border-blue-100/70 bg-white/70 backdrop-blur-sm">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">

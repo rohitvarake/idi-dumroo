@@ -1,12 +1,12 @@
 import React from 'react';
 import { Brain, BookOpen, CheckSquare, FileText, Sparkles } from 'lucide-react';
 import PublicLayout from '../layout/PublicLayout';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const PlanningAI: React.FC = () => {
   return (
     <PublicLayout>
-      <Helmet>
+      <HelmetProvider>
         <title>Content AI – Smart Learning Content Creation - Dumroo.ai</title>
         <meta name="description" content="Create AI-powered educational content efficiently with Content AI your smart assistant for building engaging, curriculum-aligned lessons." />
         
@@ -23,7 +23,7 @@ const PlanningAI: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/products/content-ai" />
-      </Helmet>
+      </HelmetProvider>
       <div className="min-h-screen bg-linear-to-br from-gray-50 to-white">
         {/* Hero Section */}
         <div className="bg-brand-600 text-white py-24">

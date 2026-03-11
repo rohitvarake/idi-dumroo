@@ -9,7 +9,7 @@ import {
 import { cn } from '../../lib/utils';
 import Navigation from '../landing/Navigation';
 import Footer from '../landing/Footer';
-import { Helmet } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 
 const features = [
   {
@@ -99,7 +99,7 @@ const benefits = [
 const HomeschoolingEducatorPortal: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col">
-      <Helmet>
+      <HelmetProvider>
         <title>Homeschooling Portal – Smart AI Tools for Parents - Dumroo.ai</title>
         <meta name="description" content="Support home-based education with AI-driven resources, lesson tracking, and smart assessments on the Homeschooling Portal." />
         
@@ -116,7 +116,7 @@ const HomeschoolingEducatorPortal: React.FC = () => {
         
         {/* Canonical URL */}
         <link rel="canonical" href="https://dumroo.ai/portals/homeschooling-portal" />
-      </Helmet>
+      </HelmetProvider>
       <Navigation />
       
       <main className="flex-1">
